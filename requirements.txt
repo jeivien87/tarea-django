@@ -1,0 +1,7 @@
+Django==5.1.6
+djangorestframework==3.15.2
+drf-spectacular==0.28.0
+PyMySQL==1.1.1
+cryptography==44.0.1
+python-dotenv==1.0.1
+requests==2.32.3
